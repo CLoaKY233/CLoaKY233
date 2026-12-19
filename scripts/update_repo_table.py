@@ -20,7 +20,8 @@ def read_featured_repos():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
-        repos.append(line)
+        full, _, desc = line.partition("|")
+        repos.append((full.strip(), desc.strip()))
     return repos
 
 
@@ -36,7 +37,7 @@ def build_table():
     if not featured:
         return "| Repo | Description | Stars |\n| --- | --- | --- |\n| _No repositories configured yet_ |  |  |"
     rows = []
-    for full in featured:
+    for full, custom_desc in featured:
         try:
             data = fetch_repo(full)
         except requests.HTTPError as err:
@@ -45,7 +46,7 @@ def build_table():
             continue
         name = data["name"]
         url = data["html_url"]
-        desc = (data.get("description") or "").replace("|", "\\|")
+        desc = (custom_desc or data.get("description") or "").replace("|", "\\|")
         stars = data.get("stargazers_count", 0)
         rows.append(f"| [{name}]({url}) | {desc} | ⭐ {stars} |")
     header = [

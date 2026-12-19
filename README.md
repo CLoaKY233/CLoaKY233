@@ -1,65 +1,33 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9f9f9f,100:000000&height=300&section=header&text=Lay%20Sheth&fontSize=60&animation=fadeIn&fontColor=FFFFFF&fontAlignY=35&desc=Rust%20Enthusiast%20|%20Python%20Virtuoso%20|%20ML%20Engineer&descAlignY=55&descAlign=50" width="100%"/>
-</div>
+# Hi, I'm Lay Sheth
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=ffffff&center=true&vCenter=true&width=500&lines=Rust+%26+Python;Distributed+Systems;RAG+%26+LLM+Systems;Fast,+Safe+Backends" alt="Typing SVG" />
-</p>
+CS graduate (B.Tech CSE, VIT Bhopal, 2026) in Indore, India. I build systems tools in Rust and AI developer tools, and I learn ML by building models from scratch. Interested in AI safety, evals and developer tooling.
 
+- **Building:** [kith](https://github.com/CLoaKY233/kith), a peer-to-peer WireGuard mesh VPN, and [plottypus](https://plottypus.com), live code review for Claude Code sessions
+- **Most used:** [siltop](https://github.com/CLoaKY233/siltop), a system monitor for Apple Silicon Macs (100+ stars)
+- **Learning:** diffusion language models, by training one from scratch ([joey](https://github.com/CLoaKY233/joey))
 
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-%23000000.svg?&style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-%23000000.svg?&style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/zed-%23000000.svg?style=for-the-badge&logo=zed-industries&logoColor=white" />
-  <img src="https://img.shields.io/badge/SurrealDB-%23000000.svg?&style=for-the-badge&logo=surrealdb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-%23000000.svg?&style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Polars-%23000000.svg?&style=for-the-badge&logo=polars&logoColor=white" />
-
-</p>
-
-## About Me
-
-CS graduate (VIT, 2026) building Rust systems and AI developer tools.
-- Building: [plottypus](https://plottypus.com), code review for coding agents, and [siltop](https://github.com/CLoaKY233/siltop), a terminal system monitor for Apple Silicon Macs
-- Exploring: diffusion language models from scratch ([joey](https://github.com/CLoaKY233/joey)), Rust, SurrealDB, vector search
-- Mission: Code production-grade systems that blend ML intelligence with systems-level reliability
-
-
-## Featured Repositories
+## Featured projects
 
 <!-- REPO-TABLE:START -->
 | Repo | Description | Stars |
 | --- | --- | --- |
-| [siltop](https://github.com/CLoaKY233/siltop) | Terminal system monitor for Apple Silicon Macs: CPU, GPU, power, temperatures, processes. | ⭐ 117 |
-| [joey](https://github.com/CLoaKY233/joey) | A masked-diffusion language model (MDLM/LLaDA-style) built from scratch in PyTorch | ⭐ 1 |
-| [serial-plotter](https://github.com/CLoaKY233/serial-plotter) | Real-time serial-port plotter for ESP32 EMG signals, written in Rust (2024). | ⭐ 0 |
-| [Multi-cycle-RAG](https://github.com/CLoaKY233/Multi-cycle-RAG) | RAG with web search, self correction, gap detection and query loops | ⭐ 11 |
-| [MIST](https://github.com/CLoaKY233/MIST) | MCP server that gives AI assistants Gmail, Calendar, Tasks, Git and notes | ⭐ 13 |
-| [EmbraceDB](https://github.com/CLoaKY233/EmbraceDB) | Embeddable key-value storage engine in C++23: B+Tree, write-ahead log and snapshot recovery | ⭐ 2 |
+| [kith](https://github.com/CLoaKY233/kith) | WireGuard mesh VPN with no coordination server: invite links, a signed membership ledger shared by every device, hole punching and member-run relays. Alpha. | ⭐ 11 |
+| [siltop](https://github.com/CLoaKY233/siltop) | Terminal system monitor for Apple Silicon Macs: CPU, GPU, ANE and DRAM power, temperatures, fans and per-process energy, without sudo. | ⭐ 117 |
+| [joey](https://github.com/CLoaKY233/joey) | Masked-diffusion language model (MDLM/LLaDA-style) written from scratch in PyTorch: own tokenizer, Transformer and sampler. ~170M base model, work in progress. | ⭐ 1 |
+| [prosthetic-hand-SIH](https://github.com/CLoaKY233/prosthetic-hand-SIH) | Myoelectric prosthetic hand, built with a team: ESP32 firmware that turns muscle (EMG) signals into servo movement, with BLE control and haptic feedback. | ⭐ 1 |
+| [Valymux](https://github.com/CLoaKY233/Valymux) | Self-hosted LLM gateway in Rust: OpenAI-compatible proxy with streaming, virtual API keys and tracing. Routing and rate limits in progress. | ⭐ 11 |
+| [EmbraceDB](https://github.com/CLoaKY233/EmbraceDB) | Embeddable key-value storage engine in C++23: B+Tree, write-ahead log and snapshot recovery. | ⭐ 2 |
 <!-- REPO-TABLE:END -->
 
-## Daily.dev
+More on my [repositories page](https://github.com/CLoaKY233?tab=repositories).
 
-<p align="center">
-  <a href="https://app.daily.dev/cloaky233">
-    <img src="https://github.com/cloaky233/cloaky233/blob/main/devcard.png?raw=true" width="320" alt="Lay Sheth aka CLoaKY's Dev Card"/>
-  </a>
-</p>
+## Skills
 
-## Let's Connect
+- **Languages:** Rust, Python, C++, TypeScript
+- **ML:** PyTorch, transformers and diffusion models, RAG
+- **Systems:** networking (WireGuard, NAT traversal), macOS internals, storage engines, async Rust (Tokio, Axum)
+- **Hardware:** ESP32, EMG signal processing
 
-I'm always open to collaborating on systems, infra, and ML-heavy projects. Feel free to reach out!
+## Contact
 
-<p align="center">
-  <a href="mailto:laysheth1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/laysheth"><img src="https://img.shields.io/badge/LinkedIn-Connect-%23000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/laysheth1"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://www.github.com/cloaky233"><img src="https://img.shields.io/badge/GitHub-Follow-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://plottypus.com"><img src="https://img.shields.io/badge/plottypus-plottypus.com-000000?style=for-the-badge&logoColor=white" /></a>
-  <!-- <a href="https://cloaky.works"><img src="https://img.shields.io/badge/Website-cloaky.works-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a> -->
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9f9f9f,100:000000&height=100&section=footer" width="100%"/>
-</div>
+[Email](mailto:laysheth1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/laysheth) · [X](https://x.com/laysheth1) · [plottypus.com](https://plottypus.com)
