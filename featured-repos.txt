@@ -1,6 +1,8 @@
-CLoaKY233/siltop
-CLoaKY233/joey
-CLoaKY233/serial-plotter
-CLoaKY233/Multi-cycle-RAG
-CLoaKY233/MIST
-CLoaKY233/EmbraceDB
+# One repo per line, in the order shown on the profile.
+# Optional: add " | your own one-line description" to override the GitHub description.
+CLoaKY233/kith | WireGuard mesh VPN with no coordination server: invite links, a signed membership ledger shared by every device, hole punching and member-run relays. Alpha.
+CLoaKY233/siltop | Terminal system monitor for Apple Silicon Macs: CPU, GPU, ANE and DRAM power, temperatures, fans and per-process energy, without sudo.
+CLoaKY233/joey | Masked-diffusion language model (MDLM/LLaDA-style) written from scratch in PyTorch: own tokenizer, Transformer and sampler. ~170M base model, work in progress.
+CLoaKY233/prosthetic-hand-SIH | Myoelectric prosthetic hand, built with a team: ESP32 firmware that turns muscle (EMG) signals into servo movement, with BLE control and haptic feedback.
+CLoaKY233/Valymux | Self-hosted LLM gateway in Rust: OpenAI-compatible proxy with streaming, virtual API keys and tracing. Routing and rate limits in progress.
+CLoaKY233/EmbraceDB | Embeddable key-value storage engine in C++23: B+Tree, write-ahead log and snapshot recovery.
